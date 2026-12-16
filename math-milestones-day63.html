@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2024–2026 纯数学里程碑 · Day 63 — Mathematics</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,"Computer Modern","Noto Serif SC",serif;background:#f5f7fa;color:#1a1f2e;line-height:1.85}
+.container{max-width:780px;margin:0 auto;padding:24px 22px 64px}
+header{text-align:center;padding:52px 0 36px;border-bottom:1px solid #c0c8d4;margin-bottom:36px}
+header .kicker{font-size:0.82rem;letter-spacing:4px;color:#3a6088;text-transform:uppercase;margin-bottom:14px}
+header h1{font-size:2.2rem;font-weight:800;color:#1e3a5f;font-family:"Times New Roman",Georgia,serif;font-style:italic;letter-spacing:1px}
+header .meta{margin-top:14px;font-size:0.92rem;color:#5a7090}
+header .epigraph{margin-top:22px;font-size:0.95rem;color:#5a7090;font-style:italic;max-width:560px;margin-left:auto;margin-right:auto;padding:0 16px;border-left:2px solid #c0c8d4;border-right:2px solid #c0c8d4}
+.card{background:#fff;border-radius:8px;padding:32px 30px;margin-bottom:28px;box-shadow:0 2px 14px rgba(30,58,95,0.07);border-top:3px solid #3a6088}
+.card h2{font-size:1.45rem;color:#1e3a5f;font-family:"Times New Roman",Georgia,serif;margin-bottom:4px;font-weight:700}
+.card .en-name{font-size:0.95rem;color:#5a7090;font-style:italic;margin-bottom:10px}
+.tag{display:inline-block;background:#e6ecf3;color:#3a6088;font-size:0.72rem;padding:3px 10px;border-radius:12px;letter-spacing:1px;margin-bottom:18px;text-transform:uppercase}
+.section{margin-top:18px}
+.section .label{font-size:0.78rem;color:#3a6088;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.section .label::before{content:"";display:inline-block;width:14px;height:1px;background:#3a6088}
+.section p{font-size:1rem;color:#2a3548}
+.section p+p{margin-top:10px}
+.formula-box{background:#f0f4f9;border-left:3px solid #1e3a5f;padding:18px 22px;margin:14px 0;font-size:1.1rem;color:#1e3a5f;text-align:center;overflow-x:auto}
+.viz{display:flex;justify-content:center;margin:22px 0;padding:18px;background:#fafbfd;border-radius:6px}
+.viz svg{max-width:100%;height:auto}
+.think{background:#eef2f6;padding:14px 18px;border-radius:4px;font-size:0.96rem;color:#2a3548;margin-top:6px;border-left:3px solid #1e3a5f}
+details{background:#fff;border-radius:6px;padding:14px 18px;margin-bottom:12px;box-shadow:0 1px 8px rgba(30,58,95,0.06)}
+details summary{cursor:pointer;color:#1e3a5f;font-weight:700;font-size:1rem}
+details div{margin-top:10px;font-size:0.95rem;color:#2a3548}
+nav.bottom{text-align:center;margin-top:40px;padding-top:24px;border-top:1px solid #c0c8d4}
+nav.bottom a{color:#3a6088;text-decoration:none;font-size:0.95rem;font-style:italic}
+nav.bottom a:hover{color:#1e3a5f}
+@media(max-width:600px){.container{padding:16px 14px 40px}header h1{font-size:1.55rem}.card{padding:24px 18px}.card h2{font-size:1.2rem}.formula-box{font-size:0.92rem;padding:14px 12px}}
+
+.crossx{border:1px solid rgba(58,96,136,0.28);border-radius:8px;padding:4px 20px;margin:10px 0 0;background:#f7f9fc}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:0.96rem;color:#2a3548}
+.crossx b{color:#1e3a5f}
+.takeaways{counter-reset:tk;list-style:none;margin:10px 0 0;padding:0;border:1px solid rgba(58,96,136,0.28);border-radius:8px;background:#f7f9fc}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(58,96,136,0.12);font-size:0.96rem;line-height:1.75;color:#2a3548}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:0.78rem;color:#3a6088}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="kicker">Day 63 · 2026.12.16</div>
+<h1>2024–2026 纯数学里程碑</h1>
+<div class="meta">几何朗兰兹 · 三维挂谷 · 希尔伯特第六问题 · o-极小性——以及 2026 年费城的四枚菲尔兹奖</div>
+<div class="epigraph">「我们必须知道，我们必将知道。」 —— David Hilbert，1930</div>
+</header>
+
+<!-- 概念 1：几何朗兰兹 -->
+<div class="card">
+<h2>几何朗兰兹对应</h2>
+<div class="en-name">Geometric Langlands Correspondence · 一部字典的两种语言</div>
+<span class="tag">Algebraic Geometry · Representation Theory</span>
+<div class="section">
+<div class="label">直觉版</div>
+<p>傅里叶变换说：同一个信号可以写在「时间」里，也可以写在「频率」里；平移的特征函数 $e^{ikx}$ 在频率侧只是一个点 $\delta_k$。<strong>朗兰兹纲领猜想，数学里存在一部远为宏大的傅里叶字典</strong>：一侧是对称性极强的「自守」对象，另一侧是「谱」对象（伽罗瓦群或基本群的表示），而且两侧用的是两个互为<strong>对偶</strong>的群 $G$ 与 $\check G$。</p>
+<p>几何版本把舞台搬到一条复代数曲线 $X$ 上，把「函数」升级成「层」。2024 年，Gaitsgory 与 Raskin 等 9 位作者用五篇、合计 800 多页的论文证明了它（arXiv:2405.03599 起）——朗兰兹纲领第一次有一整块被完整封顶。</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 150" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m1" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#c9544a"/></marker>
+<marker id="m1b" markerWidth="7" markerHeight="6" refX="1" refY="3" orient="auto"><path d="M7,0 L0,3 L7,6 z" fill="#c9544a"/></marker></defs>
+<rect x="14" y="20" width="140" height="58" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="84" y="42" font-size="11" fill="#1e3a5f" text-anchor="middle">自守侧</text>
+<text x="84" y="62" font-size="10" fill="#3a6088" text-anchor="middle">Bun_G 上的 D-模（群 G）</text>
+<rect x="226" y="20" width="140" height="58" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="296" y="42" font-size="11" fill="#1e3a5f" text-anchor="middle">谱侧</text>
+<text x="296" y="62" font-size="10" fill="#3a6088" text-anchor="middle">Ǧ 的局部系统（对偶群）</text>
+<line x1="160" y1="49" x2="220" y2="49" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m1)" marker-start="url(#m1b)"/>
+<text x="190" y="42" font-size="12" fill="#c9544a" text-anchor="middle">≃</text>
+<text x="84" y="108" font-size="10" fill="#5a7090" text-anchor="middle">Hecke 本征层</text>
+<text x="296" y="108" font-size="10" fill="#5a7090" text-anchor="middle">一个点</text>
+<text x="190" y="108" font-size="10" fill="#c9544a" text-anchor="middle">↔</text>
+<text x="190" y="136" font-size="9.5" fill="#5a7090" font-style="italic" text-anchor="middle">G = GL₁ 时，这正是 Fourier–Mukai 变换：平面波 ↔ 频率点</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">正式定义</div>
+<div class="formula-box">$$\mathrm{D\text{-}mod}(\mathrm{Bun}_G)\;\simeq\;\mathrm{IndCoh}_{\mathrm{Nilp}}(\mathrm{LocSys}_{\check G})$$</div>
+<p>$\mathrm{Bun}_G$ 是曲线 $X$ 上所有 $G$-主丛构成的「模空间」；$\mathrm{D\text{-}mod}$ 是其上「满足一组微分方程」的层——<strong>函数的范畴化</strong>。右边 $\mathrm{LocSys}_{\check G}$ 是 $X$ 的基本群到对偶群 $\check G$ 的表示之全体，$\mathrm{IndCoh}_{\mathrm{Nilp}}$ 是其上带技术性「奇异支集」条件的凝聚层。$\simeq$ 是<strong>范畴等价</strong>：不只是对象一一对应，对象之间的映射也一一对应。</p>
+</div>
+<div class="section">
+<div class="label">为什么美</div>
+<p>对偶群 $\check G$ 是整件事最神秘的地方：$SO(2n{+}1)$ 的对偶是 $Sp(2n)$，根与余根互换——<strong>一侧的对称性，在另一侧变成了它的镜像</strong>。没有人先验地预期这两个世界相关，字典却精确到范畴层面。更妙的是工具的血缘：D-模理论的奠基人柏原正树（Masaki Kashiwara）正是 2025 年阿贝尔奖得主——一位数学家半个世纪前打磨的语言，成了这次证明的母语。</p>
+</div>
+<div class="section">
+<div class="label">应用</div>
+<p>回响在物理：Kapustin 与 Witten（2006）指出，几何朗兰兹是四维 $\mathcal N{=}4$ 超对称杨–米尔斯理论中<strong>电磁对偶（S-对偶）</strong>的数学投影，$G\leftrightarrow\check G$ 对应电荷与磁荷互换。数学内部，Fargues–Scholze（2021）把几何化的思路移植到局部朗兰兹，用几何定理去打算术问题。</p>
+</div>
+<div class="section">
+<div class="label">一句话精华 + 思考题</div>
+<div class="think"><strong>朗兰兹对应是一部范畴层面的傅里叶变换：同一份信息，用 $G$ 和它的对偶群 $\check G$ 两种语言各写一遍，且一字不差。</strong><br/>思考：你所在领域里，有没有两套看似无关、却总能互相翻译的描述？那是巧合，还是一部尚未写出的字典？</div>
+</div>
+</div>
+
+<!-- 概念 2：挂谷猜想 -->
+<div class="card">
+<h2>三维挂谷猜想</h2>
+<div class="en-name">Kakeya Conjecture in ℝ³ · 每个方向一根针，体积可以为零，维数不能少</div>
+<span class="tag">Harmonic Analysis · Geometric Measure Theory</span>
+<div class="section">
+<div class="label">直觉版</div>
+<p>1917 年挂谷宗一问：让单位长的针在平面上转一整圈，最少扫过多大面积？Besicovitch 给出惊人答案：<strong>可以任意小</strong>——甚至存在面积为零、却包含每个方向单位线段的集合。</p>
+<p>那「每个方向都有一根针」就毫无代价吗？挂谷猜想说：<strong>体积可以骗过去，维数骗不过去</strong>。把每根针加粗成半径 $\delta$ 的细管，不同方向的管子必然大量重叠，但重叠得再巧，并集在每个尺度上依然「几乎填满空间」。平面情形 1971 年已解决；三维从 Wolff 1995 年的 $5/2$ 开始一点点往上挪，直到 2025 年 2 月王虹与 Joshua Zahl 证明维数恰为 3（arXiv:2502.17655）。</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg">
+<g fill="rgba(58,96,136,0.18)" stroke="#3a6088" stroke-width="0.6">
+<rect x="50" y="71" width="100" height="8" transform="rotate(0 100 75)"/>
+<rect x="54" y="69" width="100" height="8" transform="rotate(20 104 73)"/>
+<rect x="46" y="73" width="100" height="8" transform="rotate(40 96 77)"/>
+<rect x="52" y="70" width="100" height="8" transform="rotate(60 102 74)"/>
+<rect x="48" y="72" width="100" height="8" transform="rotate(80 98 76)"/>
+<rect x="51" y="74" width="100" height="8" transform="rotate(100 101 78)"/>
+<rect x="49" y="68" width="100" height="8" transform="rotate(120 99 72)"/>
+<rect x="53" y="72" width="100" height="8" transform="rotate(140 103 76)"/>
+<rect x="47" y="70" width="100" height="8" transform="rotate(160 97 74)"/>
+</g>
+<text x="100" y="142" font-size="9.5" fill="#1e3a5f" text-anchor="middle">δ-细管：每个方向一根，彼此重叠</text>
+<g font-size="10" fill="#1e3a5f">
+<text x="196" y="40">体积 → 0？</text><text x="278" y="40" fill="#3a6088">可以（Besicovitch）</text>
+<text x="196" y="70">维数 &lt; 3？</text><text x="278" y="70" fill="#c9544a">不行（Wang–Zahl）</text>
+</g>
+<text x="196" y="104" font-size="9.5" fill="#5a7090" font-style="italic">重叠不能「省掉」任何一个维度</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">正式定义</div>
+<div class="formula-box">$$K\subset\mathbb R^3\ \text{含每个方向的单位线段}\;\Longrightarrow\;\dim_H K=3$$</div>
+<p>$\dim_H$ 是 Hausdorff 维数（Day 17）：看集合在越来越细的尺度 $\delta$ 下需要多少个小球覆盖，它衡量的是<strong>精细尺度上的「厚度」</strong>，而非体积。等价的离散说法：$\delta^{-2}$ 根方向分离的 $\delta$-细管，并集体积不小于 $\delta^{\varepsilon}$（对任意 $\varepsilon&gt;0$）——几乎和它们互不重叠时一样大。</p>
+</div>
+<div class="section">
+<div class="label">为什么美</div>
+<p>对照极鲜明：有限域版本（Dvir 2008）用多项式方法<strong>一页纸</strong>证完；实数版本却耗了几代人。差别在于 $\mathbb R$ 有<strong>无穷多个尺度</strong>，坏的构型可以在每个尺度上换一种方式作弊。Wang–Zahl 先处理「粘性」（sticky）集合——在各尺度上结构自相似的情形——再证明一般集合总能化归到它，这是一种跨尺度的归纳。</p>
+</div>
+<div class="section">
+<div class="label">应用</div>
+<p>挂谷是调和分析的「地基问题」：Stein 的傅里叶限制猜想、Bochner–Riesz 猜想都蕴含它，它们描述<strong>波在空间中如何聚焦与散开</strong>，直接关乎 PDE 解的正则性（Day 40）。计算机科学里，有限域挂谷集给出了随机性「合并器」的构造（Dvir–Wigderson），用于从弱随机源中提取近乎均匀的随机比特。</p>
+</div>
+<div class="section">
+<div class="label">一句话精华 + 思考题</div>
+<div class="think"><strong>挂谷猜想说：在三维空间里为每个方向留一根针，体积可以趋于零，但 Hausdorff 维数一点都省不下来。</strong><br/>思考：有限域里一页纸、实数里二十多年——你遇到的哪些难题，难点其实在「多尺度」而不在问题本身？</div>
+</div>
+</div>
+
+<!-- 概念 3：希尔伯特第六问题 -->
+<div class="card">
+<h2>希尔伯特第六问题：从粒子到流体</h2>
+<div class="en-name">Hilbert's Sixth Problem · 牛顿 → 玻尔兹曼 → 纳维–斯托克斯</div>
+<span class="tag">PDE · Mathematical Physics</span>
+<div class="section">
+<div class="label">直觉版</div>
+<p>一杯水里有 $10^{25}$ 个分子，各自服从牛顿定律；可你描述水流时用的是连续的速度场与压强。1900 年希尔伯特要求：<strong>用数学严格地把这两层连起来</strong>——从原子论出发，经极限过程推出连续介质的运动方程。</p>
+<p>中间隔着一层「介观」：玻尔兹曼方程不跟踪单个分子，只跟踪「在位置 $x$、速度为 $v$ 的分子有多少」。Lanford（1975）只能从刚球碰撞推出它在<strong>不到一个平均自由时间</strong>内成立；困难在于粒子可能反复碰撞同一批伙伴，记忆无法被遗忘。2025 年 3 月，邓煜、Zaher Hani、Xiao Ma 把推导延长到长时间，再接上从玻尔兹曼到流体的极限，<strong>第一次走完了整条阶梯</strong>（arXiv:2503.01800）。</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 130" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m3" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#c9544a"/></marker></defs>
+<rect x="8" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="60" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">微观</text>
+<text x="60" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">N 个刚球 · 牛顿</text>
+<rect x="138" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="190" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">介观</text>
+<text x="190" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">f(t,x,v) · 玻尔兹曼</text>
+<rect x="268" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="320" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">宏观</text>
+<text x="320" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">u(t,x) · 欧拉 / N–S</text>
+<line x1="114" y1="55" x2="134" y2="55" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m3)"/>
+<line x1="244" y1="55" x2="264" y2="55" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m3)"/>
+<text x="124" y="100" font-size="9" fill="#c9544a" text-anchor="middle">Boltzmann–Grad 极限</text>
+<text x="254" y="116" font-size="9" fill="#c9544a" text-anchor="middle">碰撞频率 → ∞</text>
+<text x="190" y="18" font-size="9.5" fill="#5a7090" font-style="italic" text-anchor="middle">时间可逆 ──────────────→ 时间不可逆</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">正式定义</div>
+<div class="formula-box">$$\partial_t f+v\cdot\nabla_x f=Q(f,f),\qquad N\varepsilon^{2}\to\alpha\ \ (\varepsilon\to0)$$</div>
+<p>$f(t,x,v)$ 是相空间里的分子密度；左边是「沿直线自由飞行」，右边 $Q$ 是碰撞项：撞进速度 $v$ 的减去撞出的。右式是 Boltzmann–Grad 标度：$N$ 个直径 $\varepsilon$ 的刚球，球越小越多，使<strong>每个粒子单位时间的碰撞次数保持有限</strong>。再让 $\alpha\to\infty$（碰撞极频繁），$f$ 被压向局部麦克斯韦分布，只剩密度、速度、温度三个宏观场——它们满足的正是流体方程。</p>
+</div>
+<div class="section">
+<div class="label">为什么美</div>
+<p>牛顿力学时间可逆，玻尔兹曼方程却有 <strong>H 定理</strong>：$\int f\log f$ 只降不升——时间之箭从可逆的微观里「长」了出来。1876 年 Loschmidt 就以此质疑玻尔兹曼；严格推导给出的回答是：不可逆性来自<strong>对典型初态取统计极限</strong>，而非单条轨道。技术上，邓煜与 Hani 此前用费曼图式展开推导了波动湍流的动理学方程，这次把同一套组合账目搬到了粒子碰撞上。</p>
+</div>
+<div class="section">
+<div class="label">应用</div>
+<p>当气体稀薄到连续介质假设失效——航天器再入大气层的高空段、微机电器件中的气流——工程上就直接解玻尔兹曼方程，标准做法是 Bird 的直接模拟蒙特卡洛（DSMC）。格子玻尔兹曼方法则反向利用这条阶梯：在格点上演化简化的 $f$，宏观上自动得到 N–S 流动。</p>
+</div>
+<div class="section">
+<div class="label">一句话精华 + 思考题</div>
+<div class="think"><strong>希尔伯特第六问题的突破证明了：连续的流体定律与时间之箭，都可以从可逆的粒子碰撞里严格地「统计涌现」出来。</strong><br/>思考：若宏观规律只在「典型」初态下成立，那「非典型」的世界——比如极低熵的宇宙开端——该由谁来解释？</div>
+</div>
+</div>
+
+<!-- 概念 4：o-极小性 -->
+<div class="card">
+<h2>o-极小性与 André–Oort 猜想</h2>
+<div class="en-name">O-minimality · 驯顺的几何，算术的有限性</div>
+<span class="tag">Model Theory · Arithmetic Geometry</span>
+<div class="section">
+<div class="label">直觉版</div>
+<p>$\sin(1/x)$ 在 0 附近无限振荡，与 $x$ 轴相交无穷多次——「野」曲线让几何直觉失灵。Grothendieck 1984 年呼吁一门<strong>驯顺拓扑</strong>：只研究不会这样发疯的集合。模型论给出了精确答案——o-极小结构：其中可定义的一维集合<strong>永远只是有限个点加有限段区间</strong>。Wilkie（1996）证明加入指数函数后仍然驯顺。</p>
+<p>驯顺换来一个算术武器：Pila–Wilkie 计数定理说，驯顺集合里「真正超越」的部分，<strong>有理点极其稀少</strong>。Jacob Tsimerman 以此为核心完成了 André–Oort 猜想。</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 140" xmlns="http://www.w3.org/2000/svg">
+<line x1="20" y1="75" x2="172" y2="75" stroke="#aaa" stroke-width="0.7"/>
+<polyline points="23.0,84.4 23.0,101.0 23.1,110.0 23.1,109.4 23.1,99.5 23.2,83.3 23.2,65.1 23.2,49.5 23.3,40.4 23.3,39.8 23.3,47.5 23.4,61.5 23.4,78.4 23.5,94.4 23.5,106.0 23.5,110.9 23.6,108.3 23.6,98.9 23.6,84.8 23.7,69.0 23.7,54.4 23.8,43.9 23.8,39.2 23.9,40.9 23.9,48.6 23.9,60.8 24.0,75.2 24.0,89.4 24.1,101.2 24.1,108.7 24.2,111.0 24.2,107.7 24.2,99.7 24.3,88.2 24.3,74.9 24.4,61.8 24.4,50.6 24.5,42.7 24.5,39.2 24.6,40.2 24.6,45.6 24.7,54.4 24.7,65.7 24.8,77.9 24.8,89.6 24.9,99.6 24.9,106.8 25.0,110.6 25.1,110.5 25.1,106.8 25.2,100.0 25.2,90.7 25.3,80.1 25.3,69.1 25.4,58.7 25.5,49.9 25.5,43.5 25.6,39.8 25.6,39.1 25.7,41.4 25.8,46.4 25.8,53.6 25.9,62.4 25.9,72.1 26.0,81.8 26.1,91.0 26.1,98.9 26.2,105.1 26.3,109.2 26.3,110.9 26.4,110.3 26.5,107.5 26.6,102.6 26.6,96.1 26.7,88.4 26.8,80.0 26.9,71.5 26.9,63.2 27.0,55.6 27.1,49.2 27.2,44.1 27.2,40.8 27.3,39.1 27.4,39.3 27.5,41.2 27.6,44.6 27.6,49.5 27.7,55.4 27.8,62.1 27.9,69.3 28.0,76.7 28.1,83.9 28.2,90.7 28.2,96.8 28.3,102.0 28.4,106.1 28.5,109.0 28.6,110.6 28.7,111.0 28.8,110.1 28.9,108.0 29.0,104.8 29.1,100.7 29.2,95.9 29.3,90.4 29.4,84.5 29.5,78.4 29.6,72.2 29.7,66.3 29.8,60.6 29.9,55.3 30.0,50.7 30.1,46.7 30.2,43.5 30.4,41.2 30.5,39.7 30.6,39.0 30.7,39.2 30.8,40.3 30.9,42.1 31.1,44.6 31.2,47.7 31.3,51.4 31.4,55.6 31.5,60.0 31.7,64.8 31.8,69.7 31.9,74.6 32.1,79.5 32.2,84.2 32.3,88.7 32.5,93.0 32.6,96.9 32.7,100.4 32.9,103.4 33.0,106.0 33.2,108.0 33.3,109.5 33.4,110.5 33.6,111.0 33.7,110.9 33.9,110.3 34.0,109.3 34.2,107.8 34.3,105.9 34.5,103.6 34.7,101.0 34.8,98.1 35.0,94.9 35.1,91.6 35.3,88.1 35.5,84.5 35.6,80.8 35.8,77.1 36.0,73.4 36.2,69.7 36.3,66.2 36.5,62.8 36.7,59.5 36.9,56.5 37.1,53.6 37.3,50.9 37.4,48.5 37.6,46.4 37.8,44.5 38.0,42.9 38.2,41.6 38.4,40.5 38.6,39.7 38.8,39.2 39.0,39.0 39.2,39.1 39.4,39.4 39.7,39.9 39.9,40.7 40.1,41.7 40.3,42.9 40.5,44.3 40.8,45.9 41.0,47.6 41.2,49.5 41.4,51.5 41.7,53.6 41.9,55.8 42.2,58.1 42.4,60.5 42.6,62.9 42.9,65.4 43.1,67.9 43.4,70.4 43.6,72.8 43.9,75.3 44.2,77.8 44.4,80.2 44.7,82.5 45.0,84.8 45.2,87.0 45.5,89.2 45.8,91.3 46.1,93.2 46.4,95.1 46.7,96.9 46.9,98.6 47.2,100.2 47.5,101.7 47.8,103.1 48.1,104.3 48.4,105.5 48.8,106.5 49.1,107.5 49.4,108.3 49.7,109.0 50.0,109.6 50.4,110.1 50.7,110.5 51.0,110.7 51.4,110.9 51.7,111.0 52.1,111.0 52.4,110.9 52.8,110.7 53.1,110.4 53.5,110.0 53.8,109.6 54.2,109.1 54.6,108.5 55.0,107.8 55.4,107.1 55.7,106.3 56.1,105.5 56.5,104.6 56.9,103.7 57.3,102.7 57.7,101.7 58.1,100.6 58.6,99.5 59.0,98.4 59.4,97.2 59.8,96.0 60.3,94.8 60.7,93.6 61.2,92.3 61.6,91.1 62.1,89.8 62.5,88.5 63.0,87.3 63.5,86.0 63.9,84.7 64.4,83.4 64.9,82.1 65.4,80.8 65.9,79.6 66.4,78.3 66.9,77.1 67.4,75.8 67.9,74.6 68.4,73.4 69.0,72.2 69.5,71.0 70.1,69.8 70.6,68.7 71.2,67.5 71.7,66.4 72.3,65.3 72.8,64.2 73.4,63.2 74.0,62.2 74.6,61.2 75.2,60.2 75.8,59.2 76.4,58.3 77.0,57.4 77.6,56.5 78.3,55.6 78.9,54.8 79.6,54.0 80.2,53.2 80.9,52.4 81.5,51.7 82.2,51.0 82.9,50.3 83.6,49.6 84.3,49.0 85.0,48.4 85.7,47.8 86.4,47.2 87.1,46.6 87.9,46.1 88.6,45.6 89.3,45.1 90.1,44.7 90.9,44.2 91.6,43.8 92.4,43.4 93.2,43.0 94.0,42.7 94.8,42.3 95.6,42.0 96.5,41.7 97.3,41.4 98.2,41.2 99.0,40.9 99.9,40.7 100.7,40.5 101.6,40.3 102.5,40.1 103.4,39.9 104.3,39.8 105.2,39.6 106.2,39.5 107.1,39.4 108.1,39.3 109.0,39.2 110.0,39.2 111.0,39.1 112.0,39.1 113.0,39.0 114.0,39.0 115.0,39.0 116.1,39.0 117.1,39.0 118.2,39.0 119.3,39.1 120.3,39.1 121.4,39.2 122.5,39.2 123.7,39.3 124.8,39.3 125.9,39.4 127.1,39.5 128.3,39.6 129.5,39.7 130.6,39.8 131.9,39.9 133.1,40.1 134.3,40.2 135.6,40.3 136.8,40.5 138.1,40.6 139.4,40.8 140.7,40.9 142.0,41.1 143.4,41.2 144.7,41.4 146.1,41.6 147.4,41.8 148.8,41.9 150.2,42.1 151.7,42.3 153.1,42.5 154.6,42.7 156.0,42.9 157.5,43.1 159.0,43.3 160.5,43.5 162.1,43.7 163.6,43.9 165.2,44.1 166.8,44.3 168.4,44.5 170.0,44.7" fill="none" stroke="#c9544a" stroke-width="0.8"/>
+<text x="95" y="128" font-size="10" fill="#c9544a" text-anchor="middle">sin(1/x)：与轴交点无穷多 → 不驯顺</text>
+<line x1="210" y1="75" x2="362" y2="75" stroke="#aaa" stroke-width="0.7"/>
+<polyline points="210.0,75.0 210.8,73.7 211.5,72.5 212.2,71.2 213.0,70.0 213.8,68.8 214.5,67.5 215.2,66.4 216.0,65.2 216.8,64.0 217.5,62.9 218.2,61.8 219.0,60.7 219.8,59.7 220.5,58.7 221.2,57.7 222.0,56.7 222.8,55.8 223.5,54.9 224.2,54.1 225.0,53.2 225.8,52.5 226.5,51.7 227.2,51.0 228.0,50.4 228.8,49.7 229.5,49.2 230.2,48.6 231.0,48.2 231.8,47.7 232.5,47.3 233.2,47.0 234.0,46.7 234.8,46.4 235.5,46.2 236.2,46.0 237.0,45.9 237.8,45.8 238.5,45.8 239.2,45.8 240.0,45.8 240.8,45.9 241.5,46.1 242.2,46.3 243.0,46.5 243.8,46.8 244.5,47.1 245.2,47.5 246.0,47.9 246.8,48.3 247.5,48.8 248.2,49.3 249.0,49.9 249.8,50.5 250.5,51.1 251.2,51.8 252.0,52.5 252.8,53.2 253.5,53.9 254.2,54.7 255.0,55.5 255.8,56.4 256.5,57.2 257.2,58.1 258.0,59.0 258.8,59.9 259.5,60.9 260.2,61.8 261.0,62.8 261.8,63.8 262.5,64.8 263.2,65.8 264.0,66.8 264.8,67.8 265.5,68.8 266.2,69.9 267.0,70.9 267.8,71.9 268.5,73.0 269.2,74.0 270.0,75.0 270.8,76.0 271.5,77.0 272.2,78.0 273.0,79.0 273.8,80.0 274.5,80.9 275.2,81.9 276.0,82.8 276.8,83.7 277.5,84.6 278.2,85.5 279.0,86.3 279.8,87.2 280.5,88.0 281.2,88.7 282.0,89.5 282.8,90.2 283.5,90.9 284.2,91.5 285.0,92.2 285.8,92.8 286.5,93.4 287.2,93.9 288.0,94.4 288.8,94.9 289.5,95.3 290.2,95.7 291.0,96.1 291.8,96.4 292.5,96.7 293.2,97.0 294.0,97.2 294.8,97.4 295.5,97.5 296.2,97.6 297.0,97.7 297.8,97.8 298.5,97.8 299.2,97.7 300.0,97.7 300.8,97.6 301.5,97.4 302.2,97.3 303.0,97.1 303.8,96.8 304.5,96.6 305.2,96.3 306.0,96.0 306.8,95.6 307.5,95.2 308.2,94.8 309.0,94.3 309.8,93.9 310.5,93.4 311.2,92.8 312.0,92.3 312.8,91.7 313.5,91.1 314.2,90.5 315.0,89.9 315.8,89.2 316.5,88.6 317.2,87.9 318.0,87.2 318.8,86.5 319.5,85.7 320.2,85.0 321.0,84.3 321.8,83.5 322.5,82.7 323.2,82.0 324.0,81.2 324.8,80.4 325.5,79.7 326.2,78.9 327.0,78.1 327.8,77.3 328.5,76.5 329.2,75.8 330.0,75.0 330.8,74.2 331.5,73.5 332.2,72.7 333.0,72.0 333.8,71.3 334.5,70.6 335.2,69.9 336.0,69.2 336.8,68.5 337.5,67.9 338.2,67.2 339.0,66.6 339.8,66.0 340.5,65.4 341.2,64.9 342.0,64.3 342.8,63.8 343.5,63.3 344.2,62.8 345.0,62.4 345.8,62.0 346.5,61.6 347.2,61.2 348.0,60.8 348.8,60.5 349.5,60.2 350.2,59.9 351.0,59.7 351.8,59.5 352.5,59.3 353.2,59.1 354.0,59.0 354.8,58.9 355.5,58.8 356.2,58.7 357.0,58.7 357.8,58.7 358.5,58.7 359.2,58.7 360.0,58.8" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<text x="286" y="128" font-size="10" fill="#1e3a5f" text-anchor="middle">驯顺：只有有限个交点与拐弯</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">正式定义</div>
+<div class="formula-box">$$\#\{\,x\in X^{\mathrm{tr}}\cap\mathbb Q^n:\ H(x)\le T\,\}\;\le\;C_\varepsilon\,T^{\varepsilon}$$</div>
+<p>$X$ 是 o-极小结构里的可定义集合，$X^{\mathrm{tr}}$ 是去掉其中所有代数曲线段后的「超越部分」，$H(x)$ 是有理点的高度（分子分母的大小），$T^{\varepsilon}$ 表示<strong>增长比任何幂都慢</strong>。André–Oort 的论证是一场夹击：特殊点的伽罗瓦共轭数量随高度<strong>多项式增长</strong>，而计数定理只允许亚多项式个——矛盾迫使这些点落在代数（「特殊」）子簇上。</p>
+</div>
+<div class="section">
+<div class="label">为什么美</div>
+<p>逻辑学里最抽象的一支——研究「什么能被一阶公式定义」——成了数论的利器。André–Oort 说：Shimura 簇中若一个子簇含有 Zariski 稠密的特殊点，它自身必是特殊的。Pila（2011）证了模曲线乘积的情形，Tsimerman（2018）证了 $\mathcal A_g$，Pila–Shankar–Tsimerman（2021）收官。它与 Faltings 的 Mordell 定理（高亏格曲线只有有限个有理点，2026 年阿贝尔奖）同属一个主题：<strong>代数结构之外，特殊点只能是有限的</strong>。</p>
+</div>
+<div class="section">
+<div class="label">应用</div>
+<p>ReLU 网络是半代数函数，sigmoid 网络落在 o-极小结构中。Karpinski–Macintyre（1997）用 Khovanskii 的 Pfaffian 函数理论给 sigmoid 网络的 VC 维定出多项式上界（Day 61）；Davis–Drusvyatskiy–Kakade–Lee（2020）证明随机次梯度法在驯顺函数上收敛到稳定点，这是深度网络非光滑训练的收敛保证。</p>
+</div>
+<div class="section">
+<div class="label">2026 全景</div>
+<p>7 月费城 ICM 的四枚菲尔兹奖，三枚与本期相连：<strong>王虹</strong>（挂谷，调和分析）、<strong>邓煜</strong>（玻尔兹曼与流体）、<strong>Tsimerman</strong>（o-极小性）；第四位 <strong>John Pardon</strong> 在辛几何中建立了虚拟基本类与 Fukaya 范畴的基础。</p>
+</div>
+<div class="section">
+<div class="label">一句话精华 + 思考题</div>
+<div class="think"><strong>o-极小性把「不发疯的几何」变成定理的前提，而驯顺几何里的超越集合容不下多少有理点——这就是 André–Oort 的有限性来源。</strong><br/>思考：「驯顺」是对世界的描述，还是我们为了能证明而自愿戴上的镣铐？</div>
+</div>
+</div>
+
+<div class="card">
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>哲学 · 斯宾诺莎的双面一元论</b>：斯宾诺莎说思维与广延是同一实体的两种属性；朗兰兹对应也是同一信息的两种语言。不像在：朗兰兹有逐项可查的精确字典，心身之间至今连字典的形状都不知道。</li>
+<li><b>复杂性科学 · Anderson「More is Different」</b>：Anderson 1972 年主张每一层组织都有自己的规律，无法从下层直接读出。从刚球到 N–S 正是一次严格的涌现：宏观只记住密度、速度、温度三个量，其余 $10^{25}$ 维细节被系统地遗忘。不像在：多数生物与社会层面的「涌现」只是叙事，连推导的形状都还没有；而这里每一步都附有误差界，并且只对典型初态成立——这个限定本身就值得借鉴。</li>
+<li><b>神经科学 · Wilson–Cowan 平均场</b>：Wilson 与 Cowan（1972）把成群放电的神经元粗粒化为兴奋/抑制两个群体发放率，与「粒子 → 分布 → 场」同构。不像在：神经元异质、连接稀疏而有结构，至今没有 Lanford 式的严格极限定理。</li>
+<li><b>视觉神经科学 · 方位风车</b>：初级视皮层要在每一小块里为每个朝向配备调谐神经元，Bonhoeffer 与 Grinvald（1991）观测到的「风车」结构正是有限面积覆盖全部方向的方案。不像在：皮层是二维薄片，追求连线经济而非最小维数。</li>
+</ul></div>
+</div>
+
+<div class="card">
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>朗兰兹纲领可以看成一部宏大的傅里叶字典：自守对象与谱对象一一对应，两侧使用互为对偶的群。</li>
+<li>几何朗兰兹猜想由 Gaitsgory、Raskin 等 9 人在 2024 年用五篇、800 多页的论文完整证明。</li>
+<li>几何朗兰兹的等价是范畴层面的：$\mathrm{Bun}_G$ 上的 D-模对应对偶群 $\check G$ 的局部系统上的凝聚层。</li>
+<li>Kapustin 与 Witten 把几何朗兰兹解释为四维超对称杨–米尔斯理论中电磁对偶的数学投影。</li>
+<li>Besicovitch 集合可以体积为零却含每个方向的单位线段，挂谷猜想断言这类集合的维数不能缩小。</li>
+<li>2025 年王虹与 Zahl 证明三维挂谷集合的 Hausdorff 维数恰为 3，难点在于实数有无穷多个尺度。</li>
+<li>希尔伯特第六问题要求从原子论严格推出连续介质方程，邓煜、Hani、Ma 在 2025 年走完了牛顿到流体的整条阶梯。</li>
+<li>玻尔兹曼方程的 H 定理表明，时间之箭是对典型初态取统计极限的结果，而非单条轨道的性质。</li>
+<li>o-极小结构中的一维可定义集合只是有限个点与区间，Pila–Wilkie 定理说其超越部分有理点极少。</li>
+<li>André–Oort 猜想的证明是一场夹击：特殊点的伽罗瓦轨道多项式增长，计数定理只容许亚多项式个。</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>深入思考</h2>
+<details>
+<summary>800 页的证明，谁来确认它是对的？</summary>
+<div>传统答案是社会过程：专家逐章研读、开讨论班、在后续工作中反复使用。但当证明长到只有十几个人能完整读懂，「被接受」与「被验证」开始分离。Scholze 与 Commelin 等人 2022 年在 Lean 中形式化「液体张量」核心定理，是一种回应：把信任从人转移到机器检查的内核。代价是形式化往往比原证明长一个数量级，而几何朗兰兹依赖的高阶范畴论在形式化库中仍很薄弱。问题因此是：<strong>未来的数学共识，是由人背书还是由内核背书？</strong></div>
+</details>
+<details>
+<summary>推出了 Navier–Stokes，是否顺带解决了它的千禧年难题？</summary>
+<div>没有。邓–Hani–Ma 的推导只在宏观方程<strong>本身有光滑解的时间段内</strong>有效；三维 N–S 解是否会在有限时间爆破仍然悬而未决。这反而提出更深的问题：若 N–S 真会爆破，那在爆破点附近连续介质描述失效，物理上该退回到玻尔兹曼甚至分子层面——爆破也许不是物理的灾难，而是一种描述在宣告自己的边界。</div>
+</details>
+<details>
+<summary>有限域挂谷一页纸证完，实数版本为何难这么多？离散类比何时失效？</summary>
+<div>Dvir 的论证核心是：若集合太小，就能找到一个低次多项式在其上恒为零，再沿每条直线限制，得出多项式恒为零的矛盾。它依赖「直线上点数有限、多项式零点有限」的刚性。实数里一根细管不是直线，而是一族在不同尺度上看起来不同的对象，坏构型可以在每个尺度上以不同方式聚集。离散类比在<strong>只有一个尺度</strong>时最强；一旦问题天然多尺度，就需要像 Wang–Zahl 那样的跨尺度归纳。</div>
+</details>
+<details>
+<summary>o-极小性能否作为「可理解」的一种数学定义？</summary>
+<div>一个诱人的读法：o-极小集合在任意尺度上只有有限多种「拐弯」，这与人类能做的有限描述相吻合；神经网络恰好也落在其中。但驯顺是一个很强的限制：混沌吸引子、分形、布朗路径都不驯顺，而它们恰恰是自然界最常见的形态之一（Day 16、17、37）。也许更准确的说法是：<strong>o-极小性刻画的是「能被有限个规则彻底控制」的那部分世界</strong>，而科学中最有意思的东西常常住在它的外面。</div>
+</details>
+</div>
+<nav class="bottom">
+<a href="index.html">← 返回 Mathematics</a>
+</nav>
+</div>
+<script src="https://hub.cissychen.com/comments.js" defer></script>
+<script src="https://hub.cissychen.com/search.js" defer></script>
+<script src="https://hub.cissychen.com/index-button.js" defer></script>
+<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
+</body>
+</html>

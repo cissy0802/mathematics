@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pure Mathematics Milestones, 2024–2026 · Day 63 — Mathematics</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,"Computer Modern","Noto Serif SC",serif;background:#f5f7fa;color:#1a1f2e;line-height:1.85}
+.container{max-width:780px;margin:0 auto;padding:24px 22px 64px}
+header{text-align:center;padding:52px 0 36px;border-bottom:1px solid #c0c8d4;margin-bottom:36px}
+header .kicker{font-size:0.82rem;letter-spacing:4px;color:#3a6088;text-transform:uppercase;margin-bottom:14px}
+header h1{font-size:2.2rem;font-weight:800;color:#1e3a5f;font-family:"Times New Roman",Georgia,serif;font-style:italic;letter-spacing:1px}
+header .meta{margin-top:14px;font-size:0.92rem;color:#5a7090}
+header .epigraph{margin-top:22px;font-size:0.95rem;color:#5a7090;font-style:italic;max-width:560px;margin-left:auto;margin-right:auto;padding:0 16px;border-left:2px solid #c0c8d4;border-right:2px solid #c0c8d4}
+.card{background:#fff;border-radius:8px;padding:32px 30px;margin-bottom:28px;box-shadow:0 2px 14px rgba(30,58,95,0.07);border-top:3px solid #3a6088}
+.card h2{font-size:1.45rem;color:#1e3a5f;font-family:"Times New Roman",Georgia,serif;margin-bottom:4px;font-weight:700}
+.card .en-name{font-size:0.95rem;color:#5a7090;font-style:italic;margin-bottom:10px}
+.tag{display:inline-block;background:#e6ecf3;color:#3a6088;font-size:0.72rem;padding:3px 10px;border-radius:12px;letter-spacing:1px;margin-bottom:18px;text-transform:uppercase}
+.section{margin-top:18px}
+.section .label{font-size:0.78rem;color:#3a6088;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.section .label::before{content:"";display:inline-block;width:14px;height:1px;background:#3a6088}
+.section p{font-size:1rem;color:#2a3548}
+.section p+p{margin-top:10px}
+.formula-box{background:#f0f4f9;border-left:3px solid #1e3a5f;padding:18px 22px;margin:14px 0;font-size:1.1rem;color:#1e3a5f;text-align:center;overflow-x:auto}
+.viz{display:flex;justify-content:center;margin:22px 0;padding:18px;background:#fafbfd;border-radius:6px}
+.viz svg{max-width:100%;height:auto}
+.think{background:#eef2f6;padding:14px 18px;border-radius:4px;font-size:0.96rem;color:#2a3548;margin-top:6px;border-left:3px solid #1e3a5f}
+details{background:#fff;border-radius:6px;padding:14px 18px;margin-bottom:12px;box-shadow:0 1px 8px rgba(30,58,95,0.06)}
+details summary{cursor:pointer;color:#1e3a5f;font-weight:700;font-size:1rem}
+details div{margin-top:10px;font-size:0.95rem;color:#2a3548}
+nav.bottom{text-align:center;margin-top:40px;padding-top:24px;border-top:1px solid #c0c8d4}
+nav.bottom a{color:#3a6088;text-decoration:none;font-size:0.95rem;font-style:italic}
+nav.bottom a:hover{color:#1e3a5f}
+@media(max-width:600px){.container{padding:16px 14px 40px}header h1{font-size:1.55rem}.card{padding:24px 18px}.card h2{font-size:1.2rem}.formula-box{font-size:0.92rem;padding:14px 12px}}
+
+.crossx{border:1px solid rgba(58,96,136,0.28);border-radius:8px;padding:4px 20px;margin:10px 0 0;background:#f7f9fc}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:0.96rem;color:#2a3548}
+.crossx b{color:#1e3a5f}
+.takeaways{counter-reset:tk;list-style:none;margin:10px 0 0;padding:0;border:1px solid rgba(58,96,136,0.28);border-radius:8px;background:#f7f9fc}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(58,96,136,0.12);font-size:0.96rem;line-height:1.75;color:#2a3548}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:0.78rem;color:#3a6088}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="kicker">Day 63 · 2026.12.16</div>
+<h1>Pure Mathematics Milestones, 2024–2026</h1>
+<div class="meta">Geometric Langlands · Kakeya in 3D · Hilbert's sixth problem · o-minimality — and the four Fields Medals of Philadelphia 2026</div>
+<div class="epigraph">"We must know. We will know." — David Hilbert, 1930</div>
+</header>
+
+<!-- Concept 1: Geometric Langlands -->
+<div class="card">
+<h2>The Geometric Langlands Correspondence</h2>
+<div class="en-name">One dictionary, two languages</div>
+<span class="tag">Algebraic Geometry · Representation Theory</span>
+<div class="section">
+<div class="label">Intuition</div>
+<p>The Fourier transform says the same signal can be written in "time" or in "frequency"; an eigenfunction of translation, $e^{ikx}$, becomes a single point $\delta_k$ on the frequency side. <strong>The Langlands program conjectures a far grander Fourier dictionary</strong>: on one side, highly symmetric "automorphic" objects; on the other, "spectral" objects (representations of Galois or fundamental groups) — and the two sides use two mutually <strong>dual</strong> groups, $G$ and $\check G$.</p>
+<p>The geometric version moves the stage onto a complex algebraic curve $X$ and upgrades "functions" to "sheaves." In 2024, nine authors led by Gaitsgory and Raskin proved it in five papers totalling more than 800 pages (starting with arXiv:2405.03599) — the first time an entire block of the Langlands program has been fully capped.</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 150" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m1" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#c9544a"/></marker>
+<marker id="m1b" markerWidth="7" markerHeight="6" refX="1" refY="3" orient="auto"><path d="M7,0 L0,3 L7,6 z" fill="#c9544a"/></marker></defs>
+<rect x="14" y="20" width="140" height="58" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="84" y="42" font-size="11" fill="#1e3a5f" text-anchor="middle">Automorphic side</text>
+<text x="84" y="62" font-size="10" fill="#3a6088" text-anchor="middle">D-modules on Bun_G (group G)</text>
+<rect x="226" y="20" width="140" height="58" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="296" y="42" font-size="11" fill="#1e3a5f" text-anchor="middle">Spectral side</text>
+<text x="296" y="62" font-size="10" fill="#3a6088" text-anchor="middle">local systems for Ǧ (dual)</text>
+<line x1="160" y1="49" x2="220" y2="49" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m1)" marker-start="url(#m1b)"/>
+<text x="190" y="42" font-size="12" fill="#c9544a" text-anchor="middle">≃</text>
+<text x="84" y="108" font-size="10" fill="#5a7090" text-anchor="middle">Hecke eigensheaf</text>
+<text x="296" y="108" font-size="10" fill="#5a7090" text-anchor="middle">a single point</text>
+<text x="190" y="108" font-size="10" fill="#c9544a" text-anchor="middle">↔</text>
+<text x="190" y="136" font-size="9.5" fill="#5a7090" font-style="italic" text-anchor="middle">For G = GL₁ this is the Fourier–Mukai transform: plane wave ↔ frequency point</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">Formal definition</div>
+<div class="formula-box">$$\mathrm{D\text{-}mod}(\mathrm{Bun}_G)\;\simeq\;\mathrm{IndCoh}_{\mathrm{Nilp}}(\mathrm{LocSys}_{\check G})$$</div>
+<p>$\mathrm{Bun}_G$ is the moduli space of all principal $G$-bundles on the curve $X$; $\mathrm{D\text{-}mod}$ denotes sheaves on it that "satisfy a system of differential equations" — <strong>a categorification of functions</strong>. On the right, $\mathrm{LocSys}_{\check G}$ is the space of representations of the fundamental group of $X$ into the dual group $\check G$, and $\mathrm{IndCoh}_{\mathrm{Nilp}}$ means coherent sheaves on it with a technical "singular support" condition. The symbol $\simeq$ is an <strong>equivalence of categories</strong>: not only do objects match one to one, so do the maps between them.</p>
+</div>
+<div class="section">
+<div class="label">Why it's beautiful</div>
+<p>The dual group $\check G$ is the most mysterious part: the dual of $SO(2n{+}1)$ is $Sp(2n)$, with roots and coroots swapped — <strong>the symmetry on one side becomes its mirror image on the other</strong>. Nobody expected a priori that these two worlds were related, yet the dictionary is exact at the level of categories. The lineage of the tools is lovely too: Masaki Kashiwara, a founder of D-module theory, received the 2025 Abel Prize — a language polished half a century ago became the native tongue of this proof.</p>
+</div>
+<div class="section">
+<div class="label">Applications</div>
+<p>The echo is in physics: Kapustin and Witten (2006) showed that geometric Langlands is the mathematical shadow of <strong>electric–magnetic duality (S-duality)</strong> in four-dimensional $\mathcal N{=}4$ super Yang–Mills theory, with $G\leftrightarrow\check G$ corresponding to swapping electric and magnetic charges. Within mathematics, Fargues–Scholze (2021) transplanted the geometric approach to the local Langlands program, using geometric theorems to attack arithmetic questions.</p>
+</div>
+<div class="section">
+<div class="label">Essence + question</div>
+<div class="think"><strong>The Langlands correspondence is a Fourier transform at the level of categories: the same information written twice, in the language of $G$ and of its dual group $\check G$, with not a word lost.</strong><br/>Question: in your own field, are there two seemingly unrelated descriptions that can always be translated into each other? Coincidence — or a dictionary not yet written?</div>
+</div>
+</div>
+
+<!-- Concept 2: Kakeya -->
+<div class="card">
+<h2>The Kakeya Conjecture in Three Dimensions</h2>
+<div class="en-name">A needle in every direction: volume can vanish, dimension cannot</div>
+<span class="tag">Harmonic Analysis · Geometric Measure Theory</span>
+<div class="section">
+<div class="label">Intuition</div>
+<p>In 1917 Sōichi Kakeya asked: to turn a unit needle all the way around in the plane, what is the least area it must sweep? Besicovitch gave a startling answer: <strong>arbitrarily small</strong> — there even exist sets of zero area containing a unit segment in every direction.</p>
+<p>So is "a needle in every direction" free? The Kakeya conjecture says: <strong>volume can be cheated, dimension cannot</strong>. Thicken each needle into a tube of radius $\delta$; tubes in different directions must overlap heavily, yet however cleverly they overlap, the union still "almost fills space" at every scale. The planar case was settled in 1971; in three dimensions the bound crept upward from Wolff's $5/2$ (1995) until, in February 2025, Hong Wang and Joshua Zahl proved the dimension is exactly 3 (arXiv:2502.17655).</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg">
+<g fill="rgba(58,96,136,0.18)" stroke="#3a6088" stroke-width="0.6">
+<rect x="50" y="71" width="100" height="8" transform="rotate(0 100 75)"/>
+<rect x="54" y="69" width="100" height="8" transform="rotate(20 104 73)"/>
+<rect x="46" y="73" width="100" height="8" transform="rotate(40 96 77)"/>
+<rect x="52" y="70" width="100" height="8" transform="rotate(60 102 74)"/>
+<rect x="48" y="72" width="100" height="8" transform="rotate(80 98 76)"/>
+<rect x="51" y="74" width="100" height="8" transform="rotate(100 101 78)"/>
+<rect x="49" y="68" width="100" height="8" transform="rotate(120 99 72)"/>
+<rect x="53" y="72" width="100" height="8" transform="rotate(140 103 76)"/>
+<rect x="47" y="70" width="100" height="8" transform="rotate(160 97 74)"/>
+</g>
+<text x="100" y="142" font-size="9.5" fill="#1e3a5f" text-anchor="middle">δ-tubes: one per direction, overlapping</text>
+<g font-size="10" fill="#1e3a5f">
+<text x="196" y="40">Volume → 0?</text><text x="278" y="40" fill="#3a6088">Yes (Besicovitch)</text>
+<text x="196" y="70">Dimension &lt; 3?</text><text x="278" y="70" fill="#c9544a">No (Wang–Zahl)</text>
+</g>
+<text x="196" y="104" font-size="9.5" fill="#5a7090" font-style="italic">Overlap cannot "save" a dimension</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">Formal definition</div>
+<div class="formula-box">$$K\subset\mathbb R^3\ \text{contains a unit segment in every direction}\;\Longrightarrow\;\dim_H K=3$$</div>
+<p>$\dim_H$ is Hausdorff dimension (Day 17): it asks how many small balls are needed to cover the set as the scale $\delta$ shrinks, measuring <strong>"thickness" at fine scales</strong> rather than volume. An equivalent discrete form: the union of $\delta^{-2}$ direction-separated $\delta$-tubes has volume at least $\delta^{\varepsilon}$ (for every $\varepsilon&gt;0$) — almost as large as if they did not overlap at all.</p>
+</div>
+<div class="section">
+<div class="label">Why it's beautiful</div>
+<p>The contrast is stark: the finite-field version (Dvir, 2008) falls to the polynomial method in <strong>one page</strong>; the real version consumed generations. The difference is that $\mathbb R$ has <strong>infinitely many scales</strong>, and a bad configuration can cheat in a different way at each one. Wang and Zahl first handled "sticky" sets — those whose structure is self-similar across scales — and then showed that a general set can always be reduced to that case: an induction across scales.</p>
+</div>
+<div class="section">
+<div class="label">Applications</div>
+<p>Kakeya is a foundation stone of harmonic analysis: Stein's Fourier restriction conjecture and the Bochner–Riesz conjecture both imply it, and they describe <strong>how waves focus and disperse in space</strong>, bearing directly on the regularity of PDE solutions (Day 40). In computer science, finite-field Kakeya sets yield constructions of randomness "mergers" (Dvir–Wigderson), used to extract nearly uniform random bits from weak random sources.</p>
+</div>
+<div class="section">
+<div class="label">Essence + question</div>
+<div class="think"><strong>The Kakeya conjecture says that in three-dimensional space, a needle in every direction can have volume tending to zero, but not one bit of Hausdorff dimension can be saved.</strong><br/>Question: one page over finite fields, over twenty years over the reals — which of your hard problems are hard because they are multiscale, not because of the problem itself?</div>
+</div>
+</div>
+
+<!-- Concept 3: Hilbert's sixth problem -->
+<div class="card">
+<h2>Hilbert's Sixth Problem: From Particles to Fluids</h2>
+<div class="en-name">Newton → Boltzmann → Navier–Stokes</div>
+<span class="tag">PDE · Mathematical Physics</span>
+<div class="section">
+<div class="label">Intuition</div>
+<p>A glass of water holds about $10^{25}$ molecules, each obeying Newton's laws; yet you describe the flow with continuous velocity and pressure fields. In 1900 Hilbert demanded that <strong>mathematics rigorously connect these two levels</strong> — starting from atomism and passing by a limiting process to the equations of continuum motion.</p>
+<p>In between lies a "mesoscopic" level: the Boltzmann equation tracks no individual molecule, only "how many molecules sit at position $x$ with velocity $v$." Lanford (1975) could derive it from hard-sphere collisions only for <strong>less than one mean free time</strong>; the difficulty is that particles may repeatedly collide with the same partners, so memory is never forgotten. In March 2025, Yu Deng, Zaher Hani and Xiao Ma extended the derivation to long times and joined it to the limit from Boltzmann to fluids, <strong>climbing the whole ladder for the first time</strong> (arXiv:2503.01800).</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 130" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m3" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#c9544a"/></marker></defs>
+<rect x="8" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="60" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">Microscopic</text>
+<text x="60" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">N hard spheres · Newton</text>
+<rect x="138" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="190" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">Mesoscopic</text>
+<text x="190" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">f(t,x,v) · Boltzmann</text>
+<rect x="268" y="30" width="104" height="50" rx="5" fill="#f0f4f9" stroke="#1e3a5f"/>
+<text x="320" y="50" font-size="11" fill="#1e3a5f" text-anchor="middle">Macroscopic</text>
+<text x="320" y="68" font-size="9.5" fill="#3a6088" text-anchor="middle">u(t,x) · Euler / N–S</text>
+<line x1="114" y1="55" x2="134" y2="55" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m3)"/>
+<line x1="244" y1="55" x2="264" y2="55" stroke="#c9544a" stroke-width="1.4" marker-end="url(#m3)"/>
+<text x="124" y="100" font-size="9" fill="#c9544a" text-anchor="middle">Boltzmann–Grad limit</text>
+<text x="254" y="116" font-size="9" fill="#c9544a" text-anchor="middle">collision rate → ∞</text>
+<text x="190" y="18" font-size="9.5" fill="#5a7090" font-style="italic" text-anchor="middle">time-reversible ─────────→ time-irreversible</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">Formal definition</div>
+<div class="formula-box">$$\partial_t f+v\cdot\nabla_x f=Q(f,f),\qquad N\varepsilon^{2}\to\alpha\ \ (\varepsilon\to0)$$</div>
+<p>$f(t,x,v)$ is the density of molecules in phase space; the left side is "free flight along straight lines," and $Q$ on the right is the collision term: collisions that send molecules into velocity $v$ minus those that knock them out. The second relation is the Boltzmann–Grad scaling: $N$ hard spheres of diameter $\varepsilon$, more and smaller, so that <strong>each particle's collision rate stays finite</strong>. Then let $\alpha\to\infty$ (collisions become extremely frequent): $f$ is pressed toward a local Maxwellian, leaving only three macroscopic fields — density, velocity, temperature — and they satisfy exactly the fluid equations.</p>
+</div>
+<div class="section">
+<div class="label">Why it's beautiful</div>
+<p>Newtonian mechanics is time-reversible, yet the Boltzmann equation has the <strong>H-theorem</strong>: $\int f\log f$ only decreases — the arrow of time "grows" out of reversible microphysics. Loschmidt used exactly this to challenge Boltzmann in 1876; the rigorous derivation answers that irreversibility comes from <strong>taking a statistical limit over typical initial states</strong>, not from any single trajectory. Technically, Deng and Hani had earlier derived the kinetic equation of wave turbulence through Feynman-diagram expansions; here they carried the same combinatorial bookkeeping over to particle collisions.</p>
+</div>
+<div class="section">
+<div class="label">Applications</div>
+<p>When a gas is too rarefied for the continuum assumption — the high-altitude phase of spacecraft re-entry, airflow inside micro-electromechanical devices — engineers solve the Boltzmann equation directly, typically with Bird's Direct Simulation Monte Carlo (DSMC). Lattice Boltzmann methods use the ladder in reverse: evolve a simplified $f$ on a grid, and Navier–Stokes flow emerges automatically at the macro level.</p>
+</div>
+<div class="section">
+<div class="label">Essence + question</div>
+<div class="think"><strong>The breakthrough on Hilbert's sixth problem proves that continuous fluid laws and the arrow of time can both emerge, rigorously and statistically, from reversible particle collisions.</strong><br/>Question: if macroscopic laws hold only for "typical" initial states, who explains the atypical world — such as the extremely low-entropy beginning of the universe?</div>
+</div>
+</div>
+
+<!-- Concept 4: o-minimality -->
+<div class="card">
+<h2>O-minimality and the André–Oort Conjecture</h2>
+<div class="en-name">Tame geometry, arithmetic finiteness</div>
+<span class="tag">Model Theory · Arithmetic Geometry</span>
+<div class="section">
+<div class="label">Intuition</div>
+<p>Near 0, $\sin(1/x)$ oscillates without end and crosses the $x$-axis infinitely often — such "wild" curves break geometric intuition. In 1984 Grothendieck called for a <strong>tame topology</strong> that studies only sets that never misbehave like this. Model theory supplied the precise answer — o-minimal structures, in which every definable one-dimensional set is <strong>always just finitely many points plus finitely many intervals</strong>. Wilkie (1996) proved that adding the exponential function keeps things tame.</p>
+<p>Tameness buys an arithmetic weapon: the Pila–Wilkie counting theorem says the "genuinely transcendental" part of a tame set contains <strong>extremely few rational points</strong>. Jacob Tsimerman made this the core of the proof of the André–Oort conjecture.</p>
+</div>
+<div class="viz">
+<svg viewBox="0 0 380 140" xmlns="http://www.w3.org/2000/svg">
+<line x1="20" y1="75" x2="172" y2="75" stroke="#aaa" stroke-width="0.7"/>
+<polyline points="23.0,84.4 23.0,101.0 23.1,110.0 23.1,109.4 23.1,99.5 23.2,83.3 23.2,65.1 23.2,49.5 23.3,40.4 23.3,39.8 23.3,47.5 23.4,61.5 23.4,78.4 23.5,94.4 23.5,106.0 23.5,110.9 23.6,108.3 23.6,98.9 23.6,84.8 23.7,69.0 23.7,54.4 23.8,43.9 23.8,39.2 23.9,40.9 23.9,48.6 23.9,60.8 24.0,75.2 24.0,89.4 24.1,101.2 24.1,108.7 24.2,111.0 24.2,107.7 24.2,99.7 24.3,88.2 24.3,74.9 24.4,61.8 24.4,50.6 24.5,42.7 24.5,39.2 24.6,40.2 24.6,45.6 24.7,54.4 24.7,65.7 24.8,77.9 24.8,89.6 24.9,99.6 24.9,106.8 25.0,110.6 25.1,110.5 25.1,106.8 25.2,100.0 25.2,90.7 25.3,80.1 25.3,69.1 25.4,58.7 25.5,49.9 25.5,43.5 25.6,39.8 25.6,39.1 25.7,41.4 25.8,46.4 25.8,53.6 25.9,62.4 25.9,72.1 26.0,81.8 26.1,91.0 26.1,98.9 26.2,105.1 26.3,109.2 26.3,110.9 26.4,110.3 26.5,107.5 26.6,102.6 26.6,96.1 26.7,88.4 26.8,80.0 26.9,71.5 26.9,63.2 27.0,55.6 27.1,49.2 27.2,44.1 27.2,40.8 27.3,39.1 27.4,39.3 27.5,41.2 27.6,44.6 27.6,49.5 27.7,55.4 27.8,62.1 27.9,69.3 28.0,76.7 28.1,83.9 28.2,90.7 28.2,96.8 28.3,102.0 28.4,106.1 28.5,109.0 28.6,110.6 28.7,111.0 28.8,110.1 28.9,108.0 29.0,104.8 29.1,100.7 29.2,95.9 29.3,90.4 29.4,84.5 29.5,78.4 29.6,72.2 29.7,66.3 29.8,60.6 29.9,55.3 30.0,50.7 30.1,46.7 30.2,43.5 30.4,41.2 30.5,39.7 30.6,39.0 30.7,39.2 30.8,40.3 30.9,42.1 31.1,44.6 31.2,47.7 31.3,51.4 31.4,55.6 31.5,60.0 31.7,64.8 31.8,69.7 31.9,74.6 32.1,79.5 32.2,84.2 32.3,88.7 32.5,93.0 32.6,96.9 32.7,100.4 32.9,103.4 33.0,106.0 33.2,108.0 33.3,109.5 33.4,110.5 33.6,111.0 33.7,110.9 33.9,110.3 34.0,109.3 34.2,107.8 34.3,105.9 34.5,103.6 34.7,101.0 34.8,98.1 35.0,94.9 35.1,91.6 35.3,88.1 35.5,84.5 35.6,80.8 35.8,77.1 36.0,73.4 36.2,69.7 36.3,66.2 36.5,62.8 36.7,59.5 36.9,56.5 37.1,53.6 37.3,50.9 37.4,48.5 37.6,46.4 37.8,44.5 38.0,42.9 38.2,41.6 38.4,40.5 38.6,39.7 38.8,39.2 39.0,39.0 39.2,39.1 39.4,39.4 39.7,39.9 39.9,40.7 40.1,41.7 40.3,42.9 40.5,44.3 40.8,45.9 41.0,47.6 41.2,49.5 41.4,51.5 41.7,53.6 41.9,55.8 42.2,58.1 42.4,60.5 42.6,62.9 42.9,65.4 43.1,67.9 43.4,70.4 43.6,72.8 43.9,75.3 44.2,77.8 44.4,80.2 44.7,82.5 45.0,84.8 45.2,87.0 45.5,89.2 45.8,91.3 46.1,93.2 46.4,95.1 46.7,96.9 46.9,98.6 47.2,100.2 47.5,101.7 47.8,103.1 48.1,104.3 48.4,105.5 48.8,106.5 49.1,107.5 49.4,108.3 49.7,109.0 50.0,109.6 50.4,110.1 50.7,110.5 51.0,110.7 51.4,110.9 51.7,111.0 52.1,111.0 52.4,110.9 52.8,110.7 53.1,110.4 53.5,110.0 53.8,109.6 54.2,109.1 54.6,108.5 55.0,107.8 55.4,107.1 55.7,106.3 56.1,105.5 56.5,104.6 56.9,103.7 57.3,102.7 57.7,101.7 58.1,100.6 58.6,99.5 59.0,98.4 59.4,97.2 59.8,96.0 60.3,94.8 60.7,93.6 61.2,92.3 61.6,91.1 62.1,89.8 62.5,88.5 63.0,87.3 63.5,86.0 63.9,84.7 64.4,83.4 64.9,82.1 65.4,80.8 65.9,79.6 66.4,78.3 66.9,77.1 67.4,75.8 67.9,74.6 68.4,73.4 69.0,72.2 69.5,71.0 70.1,69.8 70.6,68.7 71.2,67.5 71.7,66.4 72.3,65.3 72.8,64.2 73.4,63.2 74.0,62.2 74.6,61.2 75.2,60.2 75.8,59.2 76.4,58.3 77.0,57.4 77.6,56.5 78.3,55.6 78.9,54.8 79.6,54.0 80.2,53.2 80.9,52.4 81.5,51.7 82.2,51.0 82.9,50.3 83.6,49.6 84.3,49.0 85.0,48.4 85.7,47.8 86.4,47.2 87.1,46.6 87.9,46.1 88.6,45.6 89.3,45.1 90.1,44.7 90.9,44.2 91.6,43.8 92.4,43.4 93.2,43.0 94.0,42.7 94.8,42.3 95.6,42.0 96.5,41.7 97.3,41.4 98.2,41.2 99.0,40.9 99.9,40.7 100.7,40.5 101.6,40.3 102.5,40.1 103.4,39.9 104.3,39.8 105.2,39.6 106.2,39.5 107.1,39.4 108.1,39.3 109.0,39.2 110.0,39.2 111.0,39.1 112.0,39.1 113.0,39.0 114.0,39.0 115.0,39.0 116.1,39.0 117.1,39.0 118.2,39.0 119.3,39.1 120.3,39.1 121.4,39.2 122.5,39.2 123.7,39.3 124.8,39.3 125.9,39.4 127.1,39.5 128.3,39.6 129.5,39.7 130.6,39.8 131.9,39.9 133.1,40.1 134.3,40.2 135.6,40.3 136.8,40.5 138.1,40.6 139.4,40.8 140.7,40.9 142.0,41.1 143.4,41.2 144.7,41.4 146.1,41.6 147.4,41.8 148.8,41.9 150.2,42.1 151.7,42.3 153.1,42.5 154.6,42.7 156.0,42.9 157.5,43.1 159.0,43.3 160.5,43.5 162.1,43.7 163.6,43.9 165.2,44.1 166.8,44.3 168.4,44.5 170.0,44.7" fill="none" stroke="#c9544a" stroke-width="0.8"/>
+<text x="95" y="128" font-size="10" fill="#c9544a" text-anchor="middle">sin(1/x): infinitely many zeros → not tame</text>
+<line x1="210" y1="75" x2="362" y2="75" stroke="#aaa" stroke-width="0.7"/>
+<polyline points="210.0,75.0 210.8,73.7 211.5,72.5 212.2,71.2 213.0,70.0 213.8,68.8 214.5,67.5 215.2,66.4 216.0,65.2 216.8,64.0 217.5,62.9 218.2,61.8 219.0,60.7 219.8,59.7 220.5,58.7 221.2,57.7 222.0,56.7 222.8,55.8 223.5,54.9 224.2,54.1 225.0,53.2 225.8,52.5 226.5,51.7 227.2,51.0 228.0,50.4 228.8,49.7 229.5,49.2 230.2,48.6 231.0,48.2 231.8,47.7 232.5,47.3 233.2,47.0 234.0,46.7 234.8,46.4 235.5,46.2 236.2,46.0 237.0,45.9 237.8,45.8 238.5,45.8 239.2,45.8 240.0,45.8 240.8,45.9 241.5,46.1 242.2,46.3 243.0,46.5 243.8,46.8 244.5,47.1 245.2,47.5 246.0,47.9 246.8,48.3 247.5,48.8 248.2,49.3 249.0,49.9 249.8,50.5 250.5,51.1 251.2,51.8 252.0,52.5 252.8,53.2 253.5,53.9 254.2,54.7 255.0,55.5 255.8,56.4 256.5,57.2 257.2,58.1 258.0,59.0 258.8,59.9 259.5,60.9 260.2,61.8 261.0,62.8 261.8,63.8 262.5,64.8 263.2,65.8 264.0,66.8 264.8,67.8 265.5,68.8 266.2,69.9 267.0,70.9 267.8,71.9 268.5,73.0 269.2,74.0 270.0,75.0 270.8,76.0 271.5,77.0 272.2,78.0 273.0,79.0 273.8,80.0 274.5,80.9 275.2,81.9 276.0,82.8 276.8,83.7 277.5,84.6 278.2,85.5 279.0,86.3 279.8,87.2 280.5,88.0 281.2,88.7 282.0,89.5 282.8,90.2 283.5,90.9 284.2,91.5 285.0,92.2 285.8,92.8 286.5,93.4 287.2,93.9 288.0,94.4 288.8,94.9 289.5,95.3 290.2,95.7 291.0,96.1 291.8,96.4 292.5,96.7 293.2,97.0 294.0,97.2 294.8,97.4 295.5,97.5 296.2,97.6 297.0,97.7 297.8,97.8 298.5,97.8 299.2,97.7 300.0,97.7 300.8,97.6 301.5,97.4 302.2,97.3 303.0,97.1 303.8,96.8 304.5,96.6 305.2,96.3 306.0,96.0 306.8,95.6 307.5,95.2 308.2,94.8 309.0,94.3 309.8,93.9 310.5,93.4 311.2,92.8 312.0,92.3 312.8,91.7 313.5,91.1 314.2,90.5 315.0,89.9 315.8,89.2 316.5,88.6 317.2,87.9 318.0,87.2 318.8,86.5 319.5,85.7 320.2,85.0 321.0,84.3 321.8,83.5 322.5,82.7 323.2,82.0 324.0,81.2 324.8,80.4 325.5,79.7 326.2,78.9 327.0,78.1 327.8,77.3 328.5,76.5 329.2,75.8 330.0,75.0 330.8,74.2 331.5,73.5 332.2,72.7 333.0,72.0 333.8,71.3 334.5,70.6 335.2,69.9 336.0,69.2 336.8,68.5 337.5,67.9 338.2,67.2 339.0,66.6 339.8,66.0 340.5,65.4 341.2,64.9 342.0,64.3 342.8,63.8 343.5,63.3 344.2,62.8 345.0,62.4 345.8,62.0 346.5,61.6 347.2,61.2 348.0,60.8 348.8,60.5 349.5,60.2 350.2,59.9 351.0,59.7 351.8,59.5 352.5,59.3 353.2,59.1 354.0,59.0 354.8,58.9 355.5,58.8 356.2,58.7 357.0,58.7 357.8,58.7 358.5,58.7 359.2,58.7 360.0,58.8" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<text x="286" y="128" font-size="10" fill="#1e3a5f" text-anchor="middle">tame: finitely many zeros and turns</text>
+</svg>
+</div>
+<div class="section">
+<div class="label">Formal definition</div>
+<div class="formula-box">$$\#\{\,x\in X^{\mathrm{tr}}\cap\mathbb Q^n:\ H(x)\le T\,\}\;\le\;C_\varepsilon\,T^{\varepsilon}$$</div>
+<p>$X$ is a definable set in an o-minimal structure, $X^{\mathrm{tr}}$ is its "transcendental part" once all algebraic pieces are removed, $H(x)$ is the height of a rational point (the size of numerators and denominators), and $T^{\varepsilon}$ means <strong>growth slower than any power</strong>. The André–Oort argument is a pincer: the number of Galois conjugates of a special point grows <strong>polynomially</strong> with its height, while the counting theorem allows only sub-polynomially many — the contradiction forces those points onto algebraic ("special") subvarieties.</p>
+</div>
+<div class="section">
+<div class="label">Why it's beautiful</div>
+<p>The most abstract branch of logic — the study of what first-order formulas can define — became a weapon in number theory. André–Oort says: if a subvariety of a Shimura variety contains a Zariski-dense set of special points, it is itself special. Pila (2011) proved the case of products of modular curves, Tsimerman (2018) the case of $\mathcal A_g$, and Pila–Shankar–Tsimerman (2021) finished it. It shares a theme with Faltings's proof of the Mordell conjecture (curves of higher genus have only finitely many rational points; 2026 Abel Prize): <strong>outside algebraic structure, special points can only be finite</strong>.</p>
+</div>
+<div class="section">
+<div class="label">Applications</div>
+<p>ReLU networks are semi-algebraic functions, and sigmoid networks live in an o-minimal structure. Karpinski–Macintyre (1997) used Khovanskii's theory of Pfaffian functions to give polynomial upper bounds on the VC dimension of sigmoid networks (Day 61); Davis–Drusvyatskiy–Kakade–Lee (2020) proved that the stochastic subgradient method converges to stationary points on tame functions — a convergence guarantee for the nonsmooth training of deep networks.</p>
+</div>
+<div class="section">
+<div class="label">The 2026 panorama</div>
+<p>Of the four Fields Medals awarded at the Philadelphia ICM in July, three connect to this issue: <strong>Hong Wang</strong> (Kakeya, harmonic analysis), <strong>Yu Deng</strong> (Boltzmann and fluids), <strong>Jacob Tsimerman</strong> (o-minimality); the fourth, <strong>John Pardon</strong>, laid foundations for virtual fundamental cycles and Fukaya categories in symplectic geometry.</p>
+</div>
+<div class="section">
+<div class="label">Essence + question</div>
+<div class="think"><strong>O-minimality turns "geometry that doesn't go crazy" into the premise of theorems, and a transcendental set in tame geometry has room for very few rational points — that is the source of finiteness in André–Oort.</strong><br/>Question: is "tameness" a description of the world, or shackles we put on willingly so that we can prove things?</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Philosophy · Spinoza's dual-aspect monism</b>: Spinoza held that thought and extension are two attributes of one substance; the Langlands correspondence is two languages for the same information. Unlike: Langlands has an exact dictionary you can check entry by entry, while for mind and body we do not yet know even the shape of the dictionary.</li>
+<li><b>Complexity science · Anderson's "More is Different"</b>: In 1972 Anderson argued that each level of organization has laws of its own that cannot be read off directly from the level below. Hard spheres to Navier–Stokes is a rigorous emergence: the macro level remembers only density, velocity and temperature, and the remaining $10^{25}$-dimensional detail is systematically forgotten. Unlike: most "emergence" in biology and society is still narrative, without even the shape of a derivation; here every step carries an error bound and holds only for typical initial states — a caveat worth borrowing in its own right.</li>
+<li><b>Neuroscience · Wilson–Cowan mean field</b>: Wilson and Cowan (1972) coarse-grained populations of spiking neurons into two firing rates, excitatory and inhibitory — the same "particles → distribution → field" structure. Unlike: neurons are heterogeneous and their connectivity sparse and structured, and no Lanford-style rigorous limit theorem exists yet.</li>
+<li><b>Visual neuroscience · orientation pinwheels</b>: Primary visual cortex must supply neurons tuned to every orientation within each small patch; the "pinwheel" layout observed by Bonhoeffer and Grinvald (1991) is exactly a scheme for covering all directions in a finite area. Unlike: cortex is a two-dimensional sheet optimizing wiring economy, not minimal dimension.</li>
+</ul></div>
+</div>
+
+<div class="card">
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>The Langlands program can be read as a grand Fourier dictionary: automorphic and spectral objects correspond one to one, with mutually dual groups on the two sides.</li>
+<li>The geometric Langlands conjecture was fully proved in 2024 by nine authors led by Gaitsgory and Raskin, in five papers totalling over 800 pages.</li>
+<li>The geometric Langlands equivalence is categorical: D-modules on $\mathrm{Bun}_G$ match coherent sheaves on local systems for the dual group $\check G$.</li>
+<li>Kapustin and Witten interpreted geometric Langlands as the mathematical shadow of electric–magnetic duality in four-dimensional super Yang–Mills theory.</li>
+<li>A Besicovitch set can have zero volume yet contain a unit segment in every direction; the Kakeya conjecture says its dimension cannot shrink.</li>
+<li>In 2025 Wang and Zahl proved that Kakeya sets in three dimensions have Hausdorff dimension exactly 3; the difficulty is that the reals have infinitely many scales.</li>
+<li>Hilbert's sixth problem asks for a rigorous derivation of continuum equations from atomism; in 2025 Deng, Hani and Ma climbed the full ladder from Newton to fluids.</li>
+<li>The H-theorem for the Boltzmann equation shows the arrow of time results from a statistical limit over typical initial states, not from any single trajectory.</li>
+<li>In an o-minimal structure, definable one-dimensional sets are finitely many points and intervals, and by Pila–Wilkie their transcendental parts hold very few rational points.</li>
+<li>The proof of the André–Oort conjecture is a pincer: Galois orbits of special points grow polynomially, while the counting theorem permits only sub-polynomially many.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>Going deeper</h2>
+<details>
+<summary>Who confirms that an 800-page proof is correct?</summary>
+<div>The traditional answer is a social process: experts study it chapter by chapter, run seminars, and use it repeatedly in later work. But once a proof is so long that only a dozen people can read all of it, "accepted" and "verified" begin to come apart. The formalization in Lean of the core theorem of the "Liquid Tensor Experiment" (Scholze, Commelin and others, 2022) is one response: shifting trust from people to a machine-checked kernel. The cost is that formalizations often run an order of magnitude longer than the original, and the higher category theory geometric Langlands depends on is still thin in formal libraries. So the question becomes: <strong>will future mathematical consensus be underwritten by people or by kernels?</strong></div>
+</details>
+<details>
+<summary>Having derived Navier–Stokes, has the Millennium Prize problem been solved along the way?</summary>
+<div>No. The Deng–Hani–Ma derivation holds only <strong>on time intervals where the macroscopic equation itself has smooth solutions</strong>; whether 3D Navier–Stokes solutions can blow up in finite time remains open. This raises a deeper question: if Navier–Stokes does blow up, the continuum description fails near the singularity, and physics should fall back to Boltzmann or even to molecules — blow-up may be not a physical catastrophe but a description announcing its own boundary.</div>
+</details>
+<details>
+<summary>Finite-field Kakeya takes one page; why is the real version so much harder? When do discrete analogies fail?</summary>
+<div>The heart of Dvir's argument: if the set is too small, there is a low-degree polynomial vanishing on it; restricting to every line then forces the polynomial to vanish identically, a contradiction. It relies on the rigidity of "finitely many points on a line, finitely many zeros of a polynomial." Over the reals a thin tube is not a line but a family of objects that look different at different scales, and bad configurations can cluster differently at each scale. Discrete analogies are strongest when there is <strong>only one scale</strong>; once a problem is inherently multiscale, you need an induction across scales like Wang–Zahl's.</div>
+</details>
+<details>
+<summary>Could o-minimality serve as a mathematical definition of "understandable"?</summary>
+<div>A tempting reading: an o-minimal set has only finitely many kinds of "turns" at any scale, matching the finite descriptions humans can give; neural networks happen to live there too. But tameness is a strong restriction: chaotic attractors, fractals and Brownian paths are not tame, and they are among nature's most common forms (Days 16, 17, 37). Perhaps more accurately, <strong>o-minimality captures the part of the world that finitely many rules can fully control</strong> — and the most interesting things in science often live outside it.</div>
+</details>
+</div>
+<nav class="bottom">
+<a href="index.en.html">← Back to Mathematics</a>
+</nav>
+</div>
+<script src="https://hub.cissychen.com/comments.js" defer></script>
+<script src="https://hub.cissychen.com/search.js" defer></script>
+<script src="https://hub.cissychen.com/index-button.js" defer></script>
+<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
+</body>
+</html>
